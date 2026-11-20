@@ -1,0 +1,10 @@
+Honda Accord 28000.00
+Ford Mustang 35000.00
+Toyota Camry 29000.00
+Hyundai Sonata 27000.00
+Kia Forte 21500.00
+Volkswagen Jetta 23000.00
+Chevrolet Malibu 26000.00
+Nissan Altima 27500.00
+Subaru Outback 31000.00
+Mazda CX5 30500.00
